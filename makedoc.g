@@ -23,8 +23,11 @@ LoadPackage("alco");
 # ));
 
 AutoDoc(rec(
+    scaffold := rec(
+        includes := [ "chapters.xml" ],
+        bib := "alco",
+    ),
     extract_examples := true,
-    scaffold := rec( MainPage := false )
 ));
 
 # Test("./tst/alco06.tst", rec(transformFunction := NormalizedWhitespace));

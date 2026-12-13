@@ -10,7 +10,7 @@
 #
 gap> START_TEST("alco04.tst");
 
-# doc/ALCO.xml:1056-1064
+# doc/chapters.xml:1045-1053
 gap> a := Indeterminate(Rationals, "a");; 
 gap> b := Indeterminate(Rationals, "b");; 
 gap> x := Indeterminate(Rationals, "x");;
@@ -21,7 +21,7 @@ gap> JacobiPolynomial(1,a,b);
 gap> ValuePol(last,x);
 1/2*a*x+1/2*b*x+1/2*a-1/2*b+x
 
-# doc/ALCO.xml:1099-1110
+# doc/chapters.xml:1088-1099
 gap> D := JordanDesignByParameters(3,8);
 <design with rank 3 and degree 8>
 gap> IsJordanDesign(D);
@@ -35,13 +35,13 @@ fail
 gap> JordanDesignByParameters(3,9);
 fail
 
-# doc/ALCO.xml:1119-1122
+# doc/chapters.xml:1108-1111
 gap> D := JordanDesignByParameters(3,8);
 <design with rank 3 and degree 8>
 gap> [JordanDesignRank(D), JordanDesignDegree(D)];
 [ 3, 8 ]
 
-# doc/ALCO.xml:1131-1140
+# doc/chapters.xml:1120-1129
 gap> D := JordanDesignByParameters(3,8);
 <design with rank 3 and degree 8>
 gap> r := JordanDesignRank(D);; d := JordanDesignDegree(D);;
@@ -53,7 +53,7 @@ gap> JordanDesignQPolynomials(D)(2);
 gap> CoefficientsOfUnivariatePolynomial(Q_k_epsilon(2,0,r,d,x));
 [ 90, -585, 819 ]
 
-# doc/ALCO.xml:1151-1165
+# doc/chapters.xml:1140-1154
 gap> D := JordanDesignByParameters(3,8);
 <design with rank 3 and degree 8>
 gap> JordanDesignConnectionCoefficients(D);
@@ -70,7 +70,7 @@ gap> for j in [1..4] do Display(Sum(List([1..4], i ->
 [ 0, 0, 1, 0 ]
 [ 0, 0, 0, 1 ]
 
-# doc/ALCO.xml:1196-1205
+# doc/chapters.xml:1185-1194
 gap> D := JordanDesignByParameters(4,4);
 <design with rank 4 and degree 4>
 gap> JordanDesignAddAngleSet(D, [2]);
@@ -82,13 +82,13 @@ gap> JordanDesignAddAngleSet(D, [1/3,1/9]);
 gap> JordanDesignAngleSet(D);
 [ 1/9, 1/3 ]
 
-# doc/ALCO.xml:1213-1216
+# doc/chapters.xml:1202-1205
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);
 <design with rank 4, degree 4, and angle set [ 1/9, 1/3 ]>
 gap> JordanDesignAngleSet(D);
 [ 1/9, 1/3 ]
 
-# doc/ALCO.xml:1226-1235
+# doc/chapters.xml:1215-1224
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);
 <design with rank 4, degree 4, and angle set [ 1/9, 1/3 ]>
 gap> p := JordanDesignNormalizedAnnihilatorPolynomial(D);
@@ -100,7 +100,7 @@ gap> ValuePol(p, 1/3);
 gap> ValuePol(p, 1);
 1
 
-# doc/ALCO.xml:1245-1252
+# doc/chapters.xml:1234-1241
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);
 <design with rank 4, degree 4, and angle set [ 1/9, 1/3 ]>
 gap> f := JordanDesignNormalizedIndicatorCoefficients(D);
@@ -110,7 +110,7 @@ gap> Sum(List([1..3], i -> f[i]*JordanDesignQPolynomials(D)(i-1)));
 gap> JordanDesignNormalizedAnnihilatorPolynomial(D);
 [ 1/16, -3/4, 27/16 ]
 
-# doc/ALCO.xml:1270-1275
+# doc/chapters.xml:1259-1264
 gap> D := JordanDesignByAngleSet(4, 4, [1/3,1/9]);
 <design with rank 4, degree 4, and angle set [ 1/9, 1/3 ]>
 gap> IsJordanDesignWithPositiveIndicatorCoefficients(D);
@@ -118,7 +118,7 @@ true
 gap> JordanDesignSpecialBound(D);
 64
 
-# doc/ALCO.xml:1297-1304
+# doc/chapters.xml:1286-1293
 gap> D := JordanDesignByAngleSet(4,4, [1/3,1/9]);
 <design with rank 4, degree 4, and angle set [ 1/9, 1/3 ]>
 gap> HasJordanDesignCardinality(D);
@@ -128,7 +128,7 @@ gap> JordanDesignAddCardinality(D, 64);
 gap> JordanDesignCardinality(D);
 64
 
-# doc/ALCO.xml:1325-1331
+# doc/chapters.xml:1314-1320
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; 
 gap> JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
@@ -137,13 +137,13 @@ gap> JordanDesignAnnihilatorPolynomial(D);
 gap> ValuePol(last, 1);
 64
 
-# doc/ALCO.xml:1341-1344
+# doc/chapters.xml:1330-1333
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> JordanDesignIndicatorCoefficients(D);
 [ 1, 7/15, 9/55 ]
 
-# doc/ALCO.xml:1366-1373
+# doc/chapters.xml:1355-1362
 gap> D := JordanDesignByAngleSet(4,4, [1/3,1/9]);
 <design with rank 4, degree 4, and angle set [ 1/9, 1/3 ]>
 gap> JordanDesignAddCardinality(D, 64);
@@ -153,13 +153,13 @@ true
 gap> JordanDesignStrength(D);
 2
 
-# doc/ALCO.xml:1419-1422
+# doc/chapters.xml:1408-1411
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> JordanDesignSubdegrees(D);
 [ 27, 36 ]
 
-# doc/ALCO.xml:1441-1449
+# doc/chapters.xml:1430-1438
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> B := JordanDesignBoseMesnerAlgebra(D);
@@ -170,7 +170,7 @@ gap> One(B); IsSCAlgebraObj(last);
 A3
 true
 
-# doc/ALCO.xml:1458-1466
+# doc/chapters.xml:1447-1455
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> for x in BasisVectors(JordanDesignBoseMesnerIdempotentBasis(D)) do Display(x); 
@@ -181,7 +181,7 @@ gap> for x in BasisVectors(JordanDesignBoseMesnerIdempotentBasis(D)) do Display(
 gap> ForAll(JordanDesignBoseMesnerIdempotentBasis(D), IsIdempotent);
 true
 
-# doc/ALCO.xml:1478-1483
+# doc/chapters.xml:1467-1472
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> A := BasisVectors(Basis(JordanDesignBoseMesnerAlgebra(D)));;
@@ -189,7 +189,7 @@ gap> p := JordanDesignIntersectionNumbers(D);;
 gap> A[1]*A[2] = Sum(List([1..3]), k -> p[k][1][2]*A[k]);
 true
 
-# doc/ALCO.xml:1497-1504
+# doc/chapters.xml:1486-1493
 gap> D := JordanDesignByAngleSet(4, 4, [1/3, 1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> q := JordanDesignKreinNumbers(D);; 
@@ -199,7 +199,7 @@ gap> Display(q);
   [ [ 27, 0, 0 ], [ 0, 36, 0 ], [ 0, 0, 1 ] ] ]
   
 
-# doc/ALCO.xml:1517-1523
+# doc/chapters.xml:1506-1512
 gap> D := JordanDesignByAngleSet(4,4,[1/3,1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> a := Basis(JordanDesignBoseMesnerAlgebra(D));;
@@ -208,7 +208,7 @@ gap> ForAll([1..3], i -> a[i] = Sum([1..3], j ->
 > JordanDesignFirstEigenmatrix(D)[i][j]*e[j]));
 true
 
-# doc/ALCO.xml:1536-1545
+# doc/chapters.xml:1525-1534
 gap> D := JordanDesignByAngleSet(4,4,[1/3,1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> a := Basis(JordanDesignBoseMesnerAlgebra(D));;
@@ -220,19 +220,19 @@ gap> JordanDesignFirstEigenmatrix(D) = Inverse(JordanDesignSecondEigenmatrix(D))
 > *JordanDesignCardinality(D);
 true
 
-# doc/ALCO.xml:1556-1559
+# doc/chapters.xml:1545-1548
 gap> D := JordanDesignByAngleSet(4,4,[1/3,1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> JordanDesignMultiplicities(D);
 [ 27, 36, 1 ]
 
-# doc/ALCO.xml:1570-1573
+# doc/chapters.xml:1559-1562
 gap> D := JordanDesignByAngleSet(4,4,[1/3,1/9]);; JordanDesignAddCardinality(D, 64);; D;
 <2-design with rank 4, degree 4, cardinality 64, and angle set [ 1/9, 1/3 ]>
 gap> DesignValencies(D);
 [ 27, 36, 1 ]
 
-# doc/ALCO.xml:1593-1634
+# doc/chapters.xml:1582-1623
 gap> JordanDesignByAngleSet(2, 1, [0,1/2]);;
 gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <Tight 3-design with rank 2, degree 1, cardinality 4, and angle set 
@@ -276,14 +276,14 @@ gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <Tight 5-design with rank 24, degree 1, cardinality 98280, and angle set
 [ 0, 1/16, 1/4 ]>
 
-# doc/ALCO.xml:1638-1642
+# doc/chapters.xml:1627-1631
 gap> JordanDesignByAngleSet(2, 2, [ 0, (5-Sqrt(5))/10, (5+Sqrt(5))/10 ]);;
 gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <Tight 5-design with rank 2, degree 2, cardinality 12, and angle set
 [ 0, -3/5*E(5)-2/5*E(5)^2-2/5*E(5)^3-3/5*E(5)^4,
   -2/5*E(5)-3/5*E(5)^2-3/5*E(5)^3-2/5*E(5)^4 ]>
 
-# doc/ALCO.xml:1648-1675
+# doc/chapters.xml:1637-1664
 gap> JordanDesignByAngleSet(2, 23, [ 0, 1/4, 3/8, 1/2, 5/8, 3/4 ]);;
 gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <Tight 11-design with rank 2, degree 23, cardinality 196560, and angle set
@@ -313,7 +313,7 @@ gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <Tight 7-design with rank 2, degree 22, cardinality 4600, and angle set
 [ 0, 1/3, 1/2, 2/3 ]>
 
-# doc/ALCO.xml:1680-1725
+# doc/chapters.xml:1669-1714
 gap> JordanDesignByAngleSet(4, 4, [0,1/4,1/2]);;
 gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <3-design with rank 4, degree 4, cardinality 180, and angle set
@@ -361,7 +361,7 @@ gap> JordanDesignAddCardinality(last, JordanDesignSpecialBound(last));
 <5-design with rank 12, degree 2, cardinality 32760, and angle set
 [ 0, 1/12, 1/4, 1/3 ]>
 
-# doc/ALCO.xml:1729-1743
+# doc/chapters.xml:1718-1732
 gap> A := [ 0, 1/4, 1/2, 3/4, (5-Sqrt(5))/8, (5+Sqrt(5))/8,
 > (3-Sqrt(5))/8, (3+Sqrt(5))/8 ];;
 gap> D := JordanDesignByAngleSet(2, 3, A);;

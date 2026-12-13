@@ -10,7 +10,7 @@
 #
 gap> START_TEST("alco06.tst");
 
-# doc/ALCO.xml:2274-2289
+# doc/chapters.xml:2263-2278
 gap> Closure([1,E(7)], \*);
 [ 1, E(7)^6, E(7)^5, E(7)^4, E(7)^3, E(7)^2, E(7) ]
 gap> QuaternionD4Basis;
@@ -28,7 +28,7 @@ gap> Closure(QuaternionD4Basis,\*);
   (1/2)*e+(1/2)*i+(-1/2)*j+(-1/2)*k, (1/2)*e+(1/2)*i+(-1/2)*j+(1/2)*k,
   (1/2)*e+(1/2)*i+(1/2)*j+(-1/2)*k, (1/2)*e+(1/2)*i+(1/2)*j+(1/2)*k, e ]
 
-# doc/ALCO.xml:2317-2323
+# doc/chapters.xml:2306-2312
 gap> start := Basis(QuaternionAlgebra(Rationals)){[2,3]};
 [ i, j ]
 gap> repeat
@@ -37,7 +37,7 @@ gap> repeat
 gap> start;
 [ (-1)*e, (-1)*i, (-1)*j, (-1)*k, k, j, i, e ]
 
-# doc/ALCO.xml:2338-2346
+# doc/chapters.xml:2327-2335
 gap> start := Basis(QuaternionAlgebra(Rationals)){[1,2]};
 [ e, i ]
 gap> gens := Basis(QuaternionAlgebra(Rationals)){[3]};

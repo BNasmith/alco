@@ -10,7 +10,7 @@
 #
 gap> START_TEST("alco01.tst");
 
-# doc/ALCO.xml:25-39
+# doc/chapters.xml:14-28
 gap> O := OctavianIntegers;
 OctavianIntegers
 gap> g := List(Basis(O), x -> List(Basis(O), y -> 
@@ -27,7 +27,7 @@ gap> Display(g);
 gap> IsGossetLatticeGramMatrix(g);
 true
 
-# doc/ALCO.xml:46-56
+# doc/chapters.xml:35-45
 gap> short := Set(ShortestVectors(g,4).vectors, y -> 
 > LinearCombination(Basis(OctavianIntegers), y));;
 gap> s := First(short, x -> x^2 + x + 2*One(x) = Zero(x));
@@ -40,7 +40,7 @@ gap> L := OctonionLatticeByGenerators(gens, One(O)*IdentityMat(3)/2);
 gap> IsLeechLatticeGramMatrix(GramMatrix(L));
 true
 
-# doc/ALCO.xml:56-79
+# doc/chapters.xml:45-68
 gap> J := AlbertAlgebra(Rationals);
 <algebra-with-one of dimension 27 over Rationals>
 gap> SemiSimpleType(Derivations(Basis(J)));

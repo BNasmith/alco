@@ -1,14 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE Book SYSTEM "gapdoc.dtd">
-
-<Book Name="ALCO">
-
-  <#Include SYSTEM "title.xml">
-
-  <TableOfContents />
-
-  <Body>
-
     <Chapter>
       <Heading>Introduction</Heading> The <Package>ALCO</Package> package provides tools for
       algebraic combinatorics, most of which was written for &GAP; during the author's Ph.D. program <Cite
@@ -2351,8 +2340,4 @@ gap> start;
 
     </Chapter>
 
-  </Body>
-  <Bibliography Databases="alco" />
-  <TheIndex />
-
-</Book>
+  
