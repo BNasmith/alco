@@ -26,7 +26,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 ## Setup
 
-1. Install [GAP](https://www.gap-system.org/Download/). The ALCO package was prepared using version 4.12. 
+1. Install [GAP](https://www.gap-system.org/install/). The ALCO package was prepared using version 4.12. 
  
 2. Clone this repository in your GAP installation as `c:/gap-4.XX.Y/pkg/alco`.
 
